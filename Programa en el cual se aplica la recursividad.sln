@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Programa en el cual se aplica la recursividad", "Programa en el cual se aplica la recursividad\Programa en el cual se aplica la recursividad.csproj", "{DAB989C1-852E-4C91-8473-9B83185FB84B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAB989C1-852E-4C91-8473-9B83185FB84B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAB989C1-852E-4C91-8473-9B83185FB84B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAB989C1-852E-4C91-8473-9B83185FB84B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAB989C1-852E-4C91-8473-9B83185FB84B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B9474F52-3361-4C6F-BF50-DD262F5B3D17}
+	EndGlobalSection
+EndGlobal
